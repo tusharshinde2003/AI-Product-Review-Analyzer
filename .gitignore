@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# ML artifacts (optional – you can keep if you want)
+# *.pkl
+
+# OS
+.DS_Store
+.env
+backend/data/Electronics_5.json

@@ -1,7 +1,6 @@
 import axios from "axios";
 
-// ⚠️ MUST MATCH BACKEND PORT EXACTLY
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://ai-product-review-analyzer-34ok.onrender.com";
 
 export const analyzeProduct = async (url) => {
   try {
@@ -14,10 +13,9 @@ export const analyzeProduct = async (url) => {
         },
       }
     );
-
     return response.data;
   } catch (error) {
-    console.error("❌ API ERROR:", error);
+    console.error("API CALL FAILED:", error);
     throw error;
   }
 };
